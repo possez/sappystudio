@@ -1,11 +1,129 @@
 <!DOCTYPE html>
-<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Sappy Studio</title>
-<meta http-equiv="refresh" content="0; url=https://possez.com.br/">
-<link rel="canonical" href="https://possez.com.br/">
-<meta property="og:title" content="Sappy Studio apresenta POSSE Z">
+<meta name="description" content="Sappy Studio, estúdio de jogos de Porto Alegre. Jogue POSSE Z grátis no navegador e conheça o ÜVER LIFE, em desenvolvimento.">
+<link rel="canonical" href="https://sappystudio.com.br/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:title" content="Sappy Studio: jogos brasileiros com bom humor">
+<meta property="og:description" content="Jogue POSSE Z grátis no navegador e conheça o ÜVER LIFE, em desenvolvimento.">
 <meta property="og:url" content="https://sappystudio.com.br/">
-<meta property="og:image" content="https://possez.com.br/previa.jpg">
-<style>body{margin:0;min-height:100vh;display:grid;place-items:center;background:#171b30;color:#fff;font:700 20px sans-serif;text-align:center}a{color:#ffc83d}</style>
-</head><body><p>Sappy Studio apresenta:<br><a href="https://possez.com.br/">Jogar POSSE Z</a></p>
-<script>location.replace('https://possez.com.br/')</script></body></html>
+<meta property="og:image" content="https://sappystudio.com.br/assets/compartilhar.jpg">
+<meta name="theme-color" content="#1d1238">
+<link rel="icon" href="assets/icone.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&family=Press+Start+2P&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+<a class="pular" href="#jogos">Pular para os jogos</a>
+
+<div class="abertura" id="topo">
+  <canvas id="cena" aria-hidden="true"></canvas>
+  <header>
+    <a class="marca" href="#topo"><img src="assets/sapo.png" alt="" width="306" height="240">Sappy Studio</a>
+    <nav aria-label="Principal">
+      <a href="#jogos">Jogos</a><a href="#historia">História</a><a href="#contato">Contato</a>
+    </nav>
+  </header>
+  <div class="palco">
+    <div class="fala">
+      <h1>Jogos brasileiros com bom humor</h1>
+      <p>A Sappy Studio é um estúdio de Porto Alegre. Nossos jogos abrem direto no navegador, sem instalar nada.</p>
+      <a class="botao" href="https://possez.com.br/">Jogar POSSE Z</a>
+    </div>
+    <button class="sapo" id="sapo" type="button" aria-label="Sappy Studio: fazer o sapo pular e tocar a vinheta">
+      <img src="assets/logo.png" alt="" width="554" height="457">
+      <span>Toque no sapo</span>
+    </button>
+  </div>
+</div>
+
+<main>
+<section class="jogos" id="jogos">
+  <h2>Nossos jogos</h2>
+  <ol>
+    <li class="jogo">
+      <a class="capa" href="https://possez.com.br/" tabindex="-1" aria-hidden="true"><img src="assets/posse-z.jpg" alt="" width="1200" height="630"></a>
+      <div class="ficha">
+        <p class="vez"><b>1P</b> Pronto para jogar</p>
+        <h3>POSSE Z</h3>
+        <p class="sub">A Batalha pelo Planalto</p>
+        <p>Zumbis querem estragar a posse. Monte a defesa, passe pelo Congresso e pela Esplanada e segure o Planalto até o fim. Depois, desafie a galera com a sua pontuação.</p>
+        <ul class="selos"><li>Sátira política</li><li>Grátis</li><li>Celular e computador</li></ul>
+        <p class="acoes"><a class="botao" href="https://possez.com.br/">Jogar agora</a><a class="elo" href="https://www.instagram.com/jogopossez/">@jogopossez</a></p>
+        <p class="nota">Sem ligação com partido ou candidato.</p>
+      </div>
+    </li>
+    <li class="jogo inverso">
+      <div class="capa"><img src="assets/uver.jpg" alt="Pipinho, de boina e bigode, encostado no carro amarelo do ÜVER LIFE, com a Usina do Gasômetro ao fundo" width="780" height="520" loading="lazy"></div>
+      <div class="ficha">
+        <p class="vez"><b>2P</b> Em desenvolvimento</p>
+        <h3><span class="oculto">ÜVER LIFE</span><span aria-hidden="true"><span class="trema">U</span>VER LIFE</span></h3>
+        <p class="sub">A vida de motorista por aplicativo</p>
+        <p>Assuma o volante com o Pipinho pelas ruas de Porto Alegre. Busque passageiros de todo tipo, encare o trânsito, ganhe dinheiro e cuide da sua nota.</p>
+        <ul class="selos"><li>Humor</li><li>Direção 3D</li><li>Navegador</li></ul>
+        <p class="acoes"><a class="elo" href="https://www.instagram.com/sappy_studio/">Acompanhe em @sappy_studio</a></p>
+        <p class="nota">Imagem: arte conceitual. Ainda sem data de lançamento.</p>
+      </div>
+    </li>
+  </ol>
+</section>
+
+<section class="historia" id="historia">
+  <div class="conto">
+    <h2>Tudo começou numa conversa de Natal</h2>
+    <div>
+      <p>Era 25 de dezembro de 2026. No meio de um papo descontraído sobre objetivos e uso de inteligência artificial, surgiu a vontade de criar jogos. Foi ali que nasceu a Sappy Studio.</p>
+      <p>O nome vem de “Sappy”, música do Nirvana de que o fundador, Vinícius Ribeiro, gosta muito. E o sapo? É uma brincadeira com a palavra: quem lê “sappy” em português já ouve um sapo.</p>
+      <p><strong>Vinícius Ribeiro</strong>, fundador<br><strong>Thiago Teixeira</strong>, colaborador</p>
+    </div>
+  </div>
+  <ol class="lagoa" id="lagoa">
+    <li><time datetime="2026-12-25">25 dez 2026</time><p>A conversa que deu origem ao estúdio.</p></li>
+    <li><time datetime="2026-12-26">26 dez 2026</time><p>O primeiro protótipo do POSSE&nbsp;Z roda no navegador.</p></li>
+    <li><time datetime="2026-12-28">28 dez 2026</time><p>O POSSE Z vai para a internet.</p></li>
+    <li><time datetime="2027-01-02">2 jan 2027</time><p>Dia do lançamento oficial do POSSE&nbsp;Z.</p></li>
+  </ol>
+</section>
+
+<section class="contato" id="contato">
+  <div>
+    <h2>Porto Alegre, RS</h2>
+    <p>É daqui que saem os nossos jogos. Fale com a gente sobre parcerias, imprensa, ideias ou aquele bug que você achou.</p>
+  </div>
+  <ul>
+    <li><span>E-mail</span><a href="mailto:sappystudio@icloud.com">sappystudio@icloud.com</a><button type="button" id="copiar">Copiar</button></li>
+    <li><span>Instagram do estúdio</span><a href="https://www.instagram.com/sappy_studio/">@sappy_studio</a></li>
+    <li><span>Instagram do POSSE Z</span><a href="https://www.instagram.com/jogopossez/">@jogopossez</a></li>
+  </ul>
+</section>
+
+<section class="duvidas" id="duvidas">
+  <h2>Perguntas frequentes</h2>
+  <div>
+    <details open><summary>Preciso instalar ou pagar para jogar?</summary><p>Não. O POSSE Z é grátis e abre no navegador do celular ou do computador.</p></details>
+    <details><summary>O POSSE Z é ligado a algum partido?</summary><p>Não. É um jogo de sátira política, sem ligação com partido ou candidato.</p></details>
+    <details><summary>Quando sai o ÜVER LIFE?</summary><p>Ainda não há data. O jogo está em desenvolvimento, e as novidades saem no Instagram @sappy_studio.</p></details>
+    <details><summary>Quem faz os jogos?</summary><p>Vinícius Ribeiro, fundador da Sappy Studio, com Thiago Teixeira como colaborador.</p></details>
+  </div>
+</section>
+</main>
+
+<footer>
+  <img src="assets/logo.png" alt="Sappy Studio" width="554" height="457" loading="lazy">
+  <nav aria-label="Rodapé">
+    <div><b>Jogos</b><a href="https://possez.com.br/">POSSE Z</a><a href="#jogos">ÜVER LIFE</a></div>
+    <div><b>Estúdio</b><a href="#historia">História</a><a href="#duvidas">Perguntas frequentes</a></div>
+    <div><b>Contato</b><a href="mailto:sappystudio@icloud.com">E-mail</a><a href="https://www.instagram.com/sappy_studio/">Instagram</a></div>
+  </nav>
+  <p>© 2026 Sappy Studio. Porto Alegre, Brasil.</p>
+</footer>
+<p class="aviso" id="aviso" role="status"></p>
+<script src="script.js"></script>
+</body>
+</html>
